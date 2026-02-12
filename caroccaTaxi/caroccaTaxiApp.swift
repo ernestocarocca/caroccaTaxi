@@ -1,4 +1,4 @@
-//
+ //
 //  caroccaTaxiApp.swift
 //  caroccaTaxi
 //
@@ -11,7 +11,7 @@ import SwiftUI
 struct caroccaTaxiApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MapView()
         }
     }
 }

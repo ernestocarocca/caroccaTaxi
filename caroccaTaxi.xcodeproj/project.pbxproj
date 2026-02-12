@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BF06961B2F3E1B4300B965B8 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF06961A2F3E1B3700B965B8 /* AppState.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		BF0695F22F3E174500B965B8 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		BF0695E42F3E174300B965B8 /* caroccaTaxi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = caroccaTaxi.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BF0695F12F3E174500B965B8 /* caroccaTaxiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = caroccaTaxiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BF0695FB2F3E174500B965B8 /* caroccaTaxiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = caroccaTaxiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF06961A2F3E1B3700B965B8 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		BF0695DB2F3E174300B965B8 = {
 			isa = PBXGroup;
 			children = (
+				BF06961A2F3E1B3700B965B8 /* AppState.swift */,
 				BF0695E62F3E174300B965B8 /* caroccaTaxi */,
 				BF0695F42F3E174500B965B8 /* caroccaTaxiTests */,
 				BF0695FE2F3E174500B965B8 /* caroccaTaxiUITests */,
@@ -236,6 +242,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF06961B2F3E1B4300B965B8 /* AppState.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
